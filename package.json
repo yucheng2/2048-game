@@ -32,9 +32,11 @@
     "format:check": "prettier --check src/ public/",
     "test": "vitest",
     "test:ui": "vitest --ui",
-    "test:coverage": "vitest --coverage"
+    "test:coverage": "vitest --coverage",
+    "clean": "rimraf node_modules dist"
   },
   "dependencies": {
+    "rimraf": "^6.1.3",
     "vue": "^3.5.29"
   },
   "devDependencies": {
